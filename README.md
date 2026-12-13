@@ -93,15 +93,9 @@ For local use, set KAGGLE_API_TOKEN in your environment or use KaggleHub’s log
 
 Keep this token private. Do not paste it into source code, notebook outputs, README, or a committed secrets file. If download access is not configured, the app will offer a dataset ZIP uploader.
 
-## Publish the dashboard
+## Interactive dashboard
 
-1. Create a public GitHub repository and upload the files in this folder.
-2. Open Streamlit Community Cloud at https://share.streamlit.io/ and connect your GitHub account.
-3. Create an app from the repository, select the branch, and choose app.py as the entry point.
-4. Add KAGGLE_API_TOKEN through the app’s Secrets settings if needed for download. Configure this before sharing so visitors see the dashboard immediately instead of needing to upload the dataset ZIP.
-5. Wait for the app to build, open its public URL in a private browser window, and test the filters and charts.
-
-See Streamlit’s current deployment guide at https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy, dependency setup at https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies, and sharing guide at https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app. The repository must include requirements.txt; its app entry point and dependency file are in the project root.
+[Open the dashboard](https://olist-ecommerce-portfolio-eqvmbfyau8lw894xu2ju4u.streamlit.app/)
 
 ## Findings and recommendations
 
@@ -126,7 +120,7 @@ Do not invent numerical results or describe item-sales value as profit.
 After publishing, enter each link in the course Google Sheet:
 
 - **GitHub repository:** paste your public repository URL.
-- **Dashboard:** paste your public Streamlit app URL.
+- **Dashboard:** [Open the Streamlit dashboard](https://olist-ecommerce-portfolio-eqvmbfyau8lw894xu2ju4u.streamlit.app/) after deployment.
 - **Dataset:** paste the Kaggle Olist dataset URL: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 Open all three links in a private browser window before submitting, then follow the Google Sheet’s confirmation instructions.
