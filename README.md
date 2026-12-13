@@ -119,12 +119,20 @@ Do not invent numerical results or describe item-sales value as profit.
 
 After publishing, enter each link in the course Google Sheet:
 
-- **GitHub repository:** paste your public repository URL.
+- **GitHub repository:** URL: https://github.com/nafizurrahaman24-bit/olist-ecommerce-portfolio
 - **Dashboard:** [Open the Streamlit dashboard](https://olist-ecommerce-portfolio-eqvmbfyau8lw894xu2ju4u.streamlit.app/) after deployment.
-- **Dataset:** paste the Kaggle Olist dataset URL: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+- **Dataset:** URL: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 Open all three links in a private browser window before submitting, then follow the Google Sheet’s confirmation instructions.
 
 ## Attribution
 
 Dataset: Olist, distributed through Kaggle. Consult the Kaggle dataset page for its terms and attribution requirements.
+
+## 👨‍💻 Author
+Nafizur Rahaman
+
+🎓 BBA in Finance, Green University of Bangladesh
+📊 Aspiring Data Analyst
+💼 Interested in Finance, Banking, Data Analytics, and Business Intelligence
+🌱 Currently learning Python, SQL, Power BI, and Data Visualization
