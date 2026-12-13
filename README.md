@@ -120,7 +120,7 @@ Do not invent numerical results or describe item-sales value as profit.
 After publishing, enter each link in the course Google Sheet:
 
 - **GitHub repository:** URL: https://github.com/nafizurrahaman24-bit/olist-ecommerce-portfolio
-- **Dashboard:** [Open the Streamlit dashboard](https://olist-ecommerce-portfolio-eqvmbfyau8lw894xu2ju4u.streamlit.app/) after deployment.
+- **Dashboard:** [Open the Streamlit dashboard](https://olist-ecommerce-portfolio-eqvmbfyau8lw894xu2ju4u.streamlit.app/)
 - **Dataset:** URL: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 Open all three links in a private browser window before submitting, then follow the Google Sheet’s confirmation instructions.
